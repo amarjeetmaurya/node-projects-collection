@@ -1,0 +1,21 @@
+{
+  "name": "mongodb-mcp-learning",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.9.0"
+  },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env server/http.js",
+    "direct": "node --env-file-if-exists=.env server/cli.js --direct",
+    "mcp": "node server/cli.js"
+  },
+  "dependencies": {
+    "@google/genai": "^3.6.1",
+    "@modelcontextprotocol/client": "^2.0.0",
+    "@modelcontextprotocol/server": "^2.0.0",
+    "mongodb": "^7.0.0",
+    "zod": "^4.0.0"
+  }
+}
